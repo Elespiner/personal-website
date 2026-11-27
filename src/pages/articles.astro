@@ -1,0 +1,30 @@
+---
+import '../styles/global.css';
+import '@fontsource/quantico';
+const pageTitle = "Articles"
+---
+
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<link rel="icon" type="image/svg+xml" href="/omega.svg" />
+		<link rel="icon" href="/omega.ico" />
+		<meta name="viewport" content="width=device-width" />
+		<meta name="generator" content={Astro.generator} />
+		<title>{pageTitle}</title>
+	</head>
+	<body>
+        <header>
+            <nav>
+                <a href="/">Home</a>
+                <a href="/essays/">Essays</a>
+                <a href="/articles/">Articles</a>
+                <a href="/about/">About Me</a>
+            </nav>
+        </header>
+		<h1>{pageTitle}</h1>
+		<p>
+            I didn't know what to name this section, but my intention here is to post more technical stuff, like tutorials, or short... articles explaining and idea, or a method.
+		</p>
+	</body>
+</html>

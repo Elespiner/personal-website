@@ -1,16 +1,43 @@
 ---
+import '../styles/global.css';
+import '@fontsource/quantico';
+const pageTitle = "Pablo Guzmán"
 ---
 
 <html lang="en">
 	<head>
 		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
+		<link rel="icon" type="image/svg+xml" href="/omega.svg" />
+		<link rel="icon" href="/omega.ico" />
 		<meta name="viewport" content="width=device-width" />
 		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
+		<title>{pageTitle}</title>
+
+		<style>
+			p {
+				font-size: 16px;
+				line-height: 2;
+				letter-spacing: 1px;
+				border: 2px solid #2ccab7;
+				padding: 20px 20px 20px 20px;
+			}
+		</style>
 	</head>
 	<body>
-		<h1>Astro</h1>
+        <header>
+            <nav>
+                <a href="/">Home</a>
+                <a href="/essays/">Essays</a>
+                <a href="/articles/">Articles</a>
+                <a href="/about/">About Me</a>
+            </nav>
+        </header>
+		<h1>{pageTitle}</h1>
+		<p>
+			Hi! I'm a Computer Science and Applied Math undergrad student interested in research, science and philosophy. 
+			This is a place where I post stuff I think are interesting in some sense, like a blog. 
+			
+			This is also a way for me to learn web development, so it is not AI generated, but I think you can already tell. I'm literally starting this project knowing very little about web.
+		</p>
 	</body>
 </html>

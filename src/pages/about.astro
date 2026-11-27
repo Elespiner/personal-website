@@ -1,0 +1,41 @@
+---
+import '../styles/global.css';
+import '@fontsource/quantico';
+const pageTitle = "About Me"
+---
+
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<link rel="icon" type="image/svg+xml" href="/omega.svg" />
+		<link rel="icon" href="/omega.ico" />
+		<meta name="viewport" content="width=device-width" />
+		<meta name="generator" content={Astro.generator} />
+		<title>{pageTitle}</title>
+	</head>
+	<body>
+        <header>
+            <nav>
+                <a href="/">Home</a>
+                <a href="/essays/">Essays</a>
+                <a href="/articles/">Articles</a>
+                <a href="/about/">About Me</a>
+            </nav>
+        </header>
+		<h1>{pageTitle}</h1>
+		<p>
+			Hi! I'm a Computer Science and Applied Math undergrad student interested in research, science and philosophy. 
+			This is a space where I post articles, or essays or just thoughts regarding mathematics, computer science concepts,
+			and my views in some sense, spatially regarding AI in my fields which is still a hot topic right know... I think the
+			uncertainty surrounding our world right know requieres us humans to think more, about things, and doing things about
+			those thoughts.<br>
+
+			One of the main things I like about all the topics I'm talking about is the deep connections one can find between them. They are
+			often not that deep though, but I'm equally amazed by them anyway.
+		</p>
+    <footer>
+        <a href="https://github.com/elespiner">Github</a>
+        <a href="https://linkedin.com">LinkedIn</a>
+    </footer>
+	</body>
+</html>
