@@ -44,8 +44,3 @@ Un ejemplo muy ligero de esto, es ignorar deliberadamente a una persona. Para al
 Otro ejemplo es el de Peter Singer. En el que un niño se está ahogando en un charco, quizás muy poco profundo, pero que para él no lo es. Para ti ese charco no significa ningún peligro. Así que ves al niño ahogándose en frente tuyo, y piensas en ayudarlo, pero eso significaría manchar tus zapatos, que te costaron 50 dólares, por lo que decides no ayudarlo y seguir adelante. Cualquiera diría que has hecho algo horrible, pero no hiciste nada.
 
 Es por esto que creo que las cosas que no haces no están exentas siempre de responsabilidad moral. Definir cuando sí debemos juzgar las no-acciones y cuando no es un tema más complejo. En situaciones más cotidianas, probablemente basta con cuestionar tus no-acciones, pero para juzgarlas en otras personas necesitamos acceso a un contexto y una información que no siempre tenemos. 
-
-
-$$
-\int_0^1 x^2dx = \frac{1}{3}
-$$

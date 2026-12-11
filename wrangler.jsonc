@@ -1,6 +1,6 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "pablo-guzman",
+  "name": "pablo",
   "compatibility_date": "2026-12-11",
   "assets": {
     "directory": "./dist"
