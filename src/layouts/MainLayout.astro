@@ -11,6 +11,14 @@ interface Props {
 }
 
 const { title, lang } = Astro.props as Props
+
+const currentPath = Astro.url.pathname;
+const otherLang = lang === "es" ? "en" : "es";
+
+const languagePath = currentPath.replace(
+    `/${lang}/`,
+    `/${otherLang}/`
+);
 ---
 
 <html lang={lang}>
@@ -26,11 +34,16 @@ const { title, lang } = Astro.props as Props
 	<body>
         <div class="site-column">
         <header class="site-header">
-            <a href="/">Pablo Guzmán</a>
+            <a href={`/${lang}/`}>Pablo Guzmán</a>
             <nav>
-                <a href="/">Home</a>
-                <a href="/blog/">Blog</a>
-                <a href="/about/">About Me</a>
+                <a href={`/${lang}/`}>{lang == "es" ? "Inicio" : "Home"}</a>
+                <a href={`/${lang}/blog/`}>Blog</a>
+                <a href={`/${lang}/about/`}>{lang == "es" ? "Sobre mí" : "About me"}</a>
+
+                <a href={languagePath}>
+                    {otherLang.toUpperCase()}
+                </a>
+
                 <button
                     id="theme-toggle"
                     class="theme-toggle"

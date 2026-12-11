@@ -1,0 +1,15 @@
+---
+import MainLayout from "../../layouts/MainLayout.astro";
+export function getStaticPaths() {
+    return [
+        { params: { lang: "es" } },
+        { params: { lang: "en" } }
+    ];
+}
+
+const { lang } = Astro.params;
+---
+
+<MainLayout title="Home | Pablo Guzmán", lang={lang}>
+    <h1>{lang === "es" ? "Inicio" : "Home"}</h1>
+</MainLayout>

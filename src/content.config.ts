@@ -1,6 +1,7 @@
 import { defineCollection } from "astro:content";
 import { glob } from "astro/loaders";
 import { z } from "astro/zod";
+import { defineConfig } from 'astro/config';
 
 const posts = defineCollection({
     loader: glob({
@@ -17,6 +18,16 @@ const posts = defineCollection({
         type: z.enum(["essay", "article", "note", "project", "review"]),
         lang: z.enum(["es", "en"])
     })
+});
+
+export default defineConfig({
+    i18n: {
+        locales: ['es', 'en'],
+        defaultLocale: 'es',
+        routing: {
+            prefixDefaultLocale: true
+        }
+    }
 });
 
 export const collections = { posts };

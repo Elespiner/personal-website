@@ -197,3 +197,54 @@ nav {
   border-top: 1px solid var(--border);
 }
 
+.blog-list {
+  margin-top: 3rem;
+}
+
+.post-preview {
+  padding: 1.5rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.post-preview:first-child {
+    border-top: 1px solid var(--border);
+}
+
+.post-preview h2 {
+    margin: 0 0 0.5rem;
+    font-size: 1.4rem;
+}
+
+.post-preview h2 a {
+    color: var(--text);
+    text-decoration: none;
+}
+
+.post-preview h2 a:hover {
+    color: var(--accent);
+}
+
+.post-preview-description {
+    margin: 0 0 1rem;
+    padding: 0;
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    line-height: 1.6;
+    letter-spacing: normal;
+}
+
+.post-meta {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    color: var(--text-secondary);
+    font-size: 0.8rem;
+}
+
+.post-type {
+    padding: 0.15rem 0.55rem;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    font-size: 0.75rem;
+    text-transform: capitalize;
+}

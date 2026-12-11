@@ -1,0 +1,67 @@
+---
+import type { GetStaticPaths } from "astro";
+import MainLayout from "../../layouts/MainLayout.astro";
+import { getCollection } from "astro:content";
+
+export function getStaticPaths() {
+	return [
+		{ params: {lang: "es"}},
+		{ params: {lang: "en"}}
+	];
+}
+
+const { lang } = Astro.params as { lang: "es" | "en" };;
+
+const posts = (await getCollection("posts"))
+	.filter((post) => post.data.lang == lang)
+	.sort(
+    (a: any, b: any) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
+);
+
+const content = {
+    es: {
+        title: "Blog",
+        description: "Aquí publico ensayos, artículos científicos o matemáticos y notas que he escrito a lo largo del tiempo."
+    },
+    en: {
+        title: "Blog",
+        description: "Here you will find essays, scientific or mathematical articles, and notes I've written over time."
+    }
+};
+---
+
+<MainLayout title={`${content[lang].title} | Pablo Guzmán`} lang={lang}>
+	<h1>{content[lang].title}</h1>
+	<p>
+		{content[lang].description}
+	</p>
+	<section class="blog-list">
+		{posts.map((post) => (
+			<article class="post-preview">
+				<h2>
+					<a href={`/${lang}/posts/${post.id}/`}>
+						{post.data.title}
+					</a>
+				</h2>
+
+				<p class="post-preview-description">{post.data.description}</p>
+
+				<div class="post-meta">
+					<time datetime={post.data.pubDate.toISOString()}>
+                        {post.data.pubDate.toLocaleDateString(lang == "es" ? "es-CL" : "en-US", {
+                            timeZone: "UTC",
+                            year: "numeric",
+                            month: "long",
+                            day: "numeric"
+                        })}
+                    </time>
+
+					<span class="post-type">
+						{post.data.type}
+					</span>
+				</div>
+			</article>
+		))}
+	</section>
+
+</MainLayout>

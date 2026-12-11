@@ -1,0 +1,45 @@
+---
+import MainLayout from "../../layouts/MainLayout.astro";
+
+export function getStaticPaths() {
+    return [
+        { params: { lang: "es" } },
+        { params: { lang: "en" } }
+    ];
+}
+
+const { lang } = Astro.params as { lang: "es" | "en" };
+
+const content = {
+    es: {
+        title: "Sobre mí",
+        description: "Estudiante de Ingeniería en Computación con un minor en Ingeniería Matemática, interesado en la investigación, la ciencia y la filosofía.",
+        paragraphs: [
+            "¡Hola! Soy estudiante de Ingeniería en Computación con un minor en Ingeniería Matemática, interesado en la investigación, la ciencia y la filosofía. Este es un espacio donde publico artículos, ensayos y reflexiones sobre matemáticas, computación y mis propias perspectivas sobre estos campos, especialmente en relación con la inteligencia artificial.",
+            "Una de las cosas que más me interesan de estos temas son las conexiones que pueden encontrarse entre ellos. No siempre son tan profundas como parecen, pero aun así me resultan fascinantes."
+        ]
+    },
+    en: {
+        title: "About Me",
+        description: "An undergraduate student interested in research, science and philosophy.",
+        paragraphs: [
+            "Hi! I'm an undergraduate student in Computer Science and Applied Mathematics, interested in research, science and philosophy. This is a space where I publish articles, essays and thoughts regarding mathematics, computer science and my own views on these fields, particularly concerning artificial intelligence.",
+            "One of the things I enjoy most about these topics is the connections one can find between them. They are not always as deep as they might seem, but I find them fascinating nonetheless."
+        ]
+    }
+};
+
+const page = content[lang];
+---
+
+<MainLayout title={`${page.title} | Pablo Guzmán`} lang={lang}>
+    <h1>{page.title}</h1>
+
+    {page.paragraphs.map((paragraph) => (
+        <p>{paragraph}</p>
+    ))}
+
+    <a href="https://github.com/elespiner" target="_blank" rel="noopener noreferrer">
+        GitHub
+    </a>
+</MainLayout>

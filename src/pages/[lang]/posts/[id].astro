@@ -1,13 +1,16 @@
 ---
-import MainLayout from "../../layouts/MainLayout.astro";
+import MainLayout from "../../../layouts/MainLayout.astro";
 import { getCollection, render } from "astro:content";
 
 // Generar una ruta por cada publicación
 export async function getStaticPaths() {
     const posts = await getCollection("posts");
 
-    return posts.map((post) => ({
-        params: { id: post.id },
+    return posts.map((post: any) => ({
+        params: {
+            lang: post.data.lang,
+            id: post.id
+        },
         props: { post }
     }));
 }
@@ -17,6 +20,20 @@ const { post } = Astro.props;
 
 // Renderizar su contenido Markdown
 const { Content } = await render(post);
+
+const labels: any = {
+    es: {
+        published: "Publicado el",
+        written: "Escrito el"
+    },
+    en: {
+        published: "Published on",
+        written: "Written on"
+    }
+};
+
+const lang = post.data.lang;
+const text = labels[lang];
 ---
 
 <MainLayout title={`${post.data.title} | Pablo Guzmán`} lang={post.data.lang}>
@@ -26,9 +43,9 @@ const { Content } = await render(post);
             <p class="post-description">{post.data.description}</p>
             <div class="post-dates">
                 <p>
-                    Published on:{" "}
+                    {text.published}{" "}
                     <time datetime={post.data.pubDate.toISOString()}>
-                        {post.data.pubDate.toLocaleDateString("en-US", {
+                        {post.data.pubDate.toLocaleDateString(lang == "es" ? "es-CL" : "en-US", {
                             timeZone: "UTC",
                             year: "numeric",
                             month: "long",
@@ -38,9 +55,9 @@ const { Content } = await render(post);
                 </p>
             {post.data.writeDate && (
                 <p>
-                    Written on:{" "}
+                    {text.written}{" "}
                     <time datetime={post.data.writeDate.toISOString()}>
-                        {post.data.writeDate.toLocaleDateString("en-US", {
+                        {post.data.writeDate.toLocaleDateString(lang == "es" ? "es-CL" : "en-US", {
                             timeZone: "UTC",
                             year: "numeric",
                             month: "long",

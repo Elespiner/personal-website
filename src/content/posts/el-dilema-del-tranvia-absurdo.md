@@ -18,7 +18,7 @@ No sé que tiene de especial (en realidad lo intuyo), pero gatilló un montón d
 
 Es el típico problema del tranvía. En el original (en alguna de las versiones que se consideran la original) estás ante las vías del tranvía imparable que va a toda velocidad a atropellar y matar inequívocamente a 5 personas. Tú tienes a tu alcance una palanca que desviaría el tranvía por una vía alternativa que solo tiene a 1 persona atada a las vías, inocente como las demás. La pregunta es ¿tiras de la palanca? ¿O dejas todo como está? Esto se relaciona mucho con el problema de las no-acciones que intento ingenuamente discutir en [Ética, Figura y Fondo](http://localhost:4321/posts/etica-figura-y-fondo/).
 
-En la variación del problema del tranvía del meme no hay nadie atado a las vías, ambos caminos no tienen consecuencia alguna sobre la existencia, el futuro es banal y no tienes voz real sobre este. Tu eres insignificante, no hay nadie en peligro pero aún así tienes la palanca frente a ti ¿tiras de ella? Esta es claramente una versión [[El Mito de Sísifo|absurda]] del dilema. Absurda en el sentido de Camus.
+En la variación del problema del tranvía del meme no hay nadie atado a las vías, ambos caminos no tienen consecuencia alguna sobre la existencia, el futuro es banal y no tienes voz real sobre este. Tu eres insignificante, no hay nadie en peligro pero aún así tienes la palanca frente a ti ¿tiras de ella? Esta es claramente una versión absurda del dilema. Absurda en el sentido de Camus.
 
 Y mi respuesta inmediata al ver el meme fue la de Camus: _claro sí que tiro de la palanca_. Instantáneo. Eso quizás me hace darme cuenta de que estoy mucho más de acuerdo con el Camus del mito de Sísifo de lo que pensaba.
 
