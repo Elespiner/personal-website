@@ -1,10 +1,22 @@
+---
+title: "El dilema del tranvía absurdo"
+description: "Reflexiones sobre un meme absurdo"
+pubDate: 2026-12-11
+writeDate: 2026-08-06
+tags: ["philosophy"]
+type: "essay"
+lang: "es"
+---
+
 Me gustaría analizar este meme:
 
-![[Pasted image 20260806215533.png|300]]
+<p align="center">
+    <img src="/images/absurd_meme.png" width="350">
+</p>
 
-No sé que tiene de especial (en realidad lo intuyo) pero gatilló un montón de pensamientos en cuanto lo vi en Instagram y me decidí pegarlo vulgarmente aquí.
+No sé que tiene de especial (en realidad lo intuyo), pero gatilló un montón de pensamientos en cuanto lo vi en Instagram y me decidí pegarlo aquí y empezar a escribir.
 
-Es el típico problema del tranvía. En el original (en alguna de las versiones que se consideran la original) estas ante las vías del tranvía imparable que va a toda velocidad a atropellar y matar inequívocamente a 5 personas. Tú tienes a tu alcance una palanca que desviaría el tranvía por una vía alternativa que solo contiene a 1 personas, inocente como las demás. La pregunta es ¿tiras de la palanca? ¿O dejas todo como está? Esto se relaciona mucho con el problema de las no-acciones que intento ingenuamente discutir en [[Ética, Figura y Fondo]].
+Es el típico problema del tranvía. En el original (en alguna de las versiones que se consideran la original) estás ante las vías del tranvía imparable que va a toda velocidad a atropellar y matar inequívocamente a 5 personas. Tú tienes a tu alcance una palanca que desviaría el tranvía por una vía alternativa que solo tiene a 1 persona atada a las vías, inocente como las demás. La pregunta es ¿tiras de la palanca? ¿O dejas todo como está? Esto se relaciona mucho con el problema de las no-acciones que intento ingenuamente discutir en [Ética, Figura y Fondo](http://localhost:4321/posts/etica-figura-y-fondo/).
 
 En la variación del problema del tranvía del meme no hay nadie atado a las vías, ambos caminos no tienen consecuencia alguna sobre la existencia, el futuro es banal y no tienes voz real sobre este. Tu eres insignificante, no hay nadie en peligro pero aún así tienes la palanca frente a ti ¿tiras de ella? Esta es claramente una versión [[El Mito de Sísifo|absurda]] del dilema. Absurda en el sentido de Camus.
 

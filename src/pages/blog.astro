@@ -1,0 +1,32 @@
+---
+import MainLayout from "../layouts/MainLayout.astro";
+import { getCollection } from "astro:content";
+
+const posts = (await getCollection("posts")).sort(
+    (a: any, b: any) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
+);
+---
+
+<MainLayout title="Blog | Pablo Guzmán", lang="en">
+	<h1>Blog</h1>
+	<p>
+		Here you will find some essays, scientific or mathematic articles or notes I've been writing over time. Sometimes I post somthing new.
+	</p>
+	<section>
+	<ul>
+		{posts.map((post) => (
+			<li>
+				<article>
+					<h2>
+						<a href={`/posts/${post.id}/`}>
+							{post.data.title}
+						</a>
+					</h2>
+					<p>{post.data.description}</p>
+				</article>
+			</li>
+		))}
+	</ul>
+	</section>
+
+</MainLayout>

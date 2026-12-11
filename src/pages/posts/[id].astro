@@ -1,0 +1,59 @@
+---
+import MainLayout from "../../layouts/MainLayout.astro";
+import { getCollection, render } from "astro:content";
+
+// Generar una ruta por cada publicación
+export async function getStaticPaths() {
+    const posts = await getCollection("posts");
+
+    return posts.map((post) => ({
+        params: { id: post.id },
+        props: { post }
+    }));
+}
+
+// Recuperar la publicación correspondiente
+const { post } = Astro.props;
+
+// Renderizar su contenido Markdown
+const { Content } = await render(post);
+---
+
+<MainLayout title={`${post.data.title} | Pablo Guzmán`} lang={post.data.lang}>
+    <article>
+        <header class="post-header">
+            <h1>{post.data.title}</h1>
+            <p class="post-description">{post.data.description}</p>
+            <div class="post-dates">
+                <p>
+                    Published on:{" "}
+                    <time datetime={post.data.pubDate.toISOString()}>
+                        {post.data.pubDate.toLocaleDateString("en-US", {
+                            timeZone: "UTC",
+                            year: "numeric",
+                            month: "long",
+                            day: "numeric"
+                        })}
+                    </time>
+                </p>
+            {post.data.writeDate && (
+                <p>
+                    Written on:{" "}
+                    <time datetime={post.data.writeDate.toISOString()}>
+                        {post.data.writeDate.toLocaleDateString("en-US", {
+                            timeZone: "UTC",
+                            year: "numeric",
+                            month: "long",
+                            day: "numeric"
+                        })}
+                    </time>
+                </p>
+            )}
+            </div>
+        </header>
+
+        <div class="post-content">
+            <Content />
+        </div>
+    </article>
+</MainLayout>

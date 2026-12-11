@@ -1,0 +1,90 @@
+---
+import '../styles/global.css';
+import '@fontsource/quantico';
+import 'katex/dist/katex.min.css';
+import '@fontsource/lora/400.css';
+import '@fontsource/lora/700.css';
+import '@fontsource/jetbrains-mono/400.css';
+interface Props {
+    title: string,
+    lang: string
+}
+
+const { title, lang } = Astro.props as Props
+---
+
+<html lang={lang}>
+	<head>
+		<meta charset="utf-8" />
+		<link rel="icon" type="image/svg+xml" href="/omega.svg" />
+		<link rel="icon" href="/omega.ico" />
+		<meta name="viewport" content="width=device-width" />
+		<meta name="generator" content={Astro.generator} />
+		<title>{title}</title>
+
+	</head>
+	<body>
+        <div class="site-column">
+        <header class="site-header">
+            <a href="/">Pablo Guzmán</a>
+            <nav>
+                <a href="/">Home</a>
+                <a href="/blog/">Blog</a>
+                <a href="/about/">About Me</a>
+                <button
+                    id="theme-toggle"
+                    class="theme-toggle"
+                    type="button"
+                    aria-label="Cambiar modo de color"
+                    aria-pressed="false"
+                >
+                    <span class="toggle-thumb"></span>
+                </button>
+            </nav>
+        </header>
+        <main>
+            <div class="content-container">
+                <slot></slot>
+            </div>
+        </main>
+        <footer class="site-footer">
+            @ 2026 Pablo Guzmán
+        </footer>
+        </div>
+	</body>
+</html>
+
+<script>
+    const root = document.documentElement;
+    const button = document.querySelector("#theme-toggle");
+
+    const savedTheme = localStorage.getItem("theme");
+
+    if (savedTheme === "light" || savedTheme === "dark") {
+        root.dataset.theme = savedTheme;
+    }
+
+    function updateButton() {
+        if (!button) return;
+
+        const isLight = root.dataset.theme === "light";
+
+        button.setAttribute("aria-pressed", String(isLight));
+        button.setAttribute(
+            "aria-label",
+            isLight ? "Cambiar a modo oscuro" : "Cambiar a modo claro"
+        );
+    }
+
+    updateButton();
+
+    button?.addEventListener("click", () => {
+        const nextTheme =
+            root.dataset.theme === "dark" ? "light" : "dark";
+
+        root.dataset.theme = nextTheme;
+        localStorage.setItem("theme", nextTheme);
+
+        updateButton();
+    });
+</script>

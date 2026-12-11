@@ -1,3 +1,14 @@
+---
+title: "¿Puedes distinguir una máquina de un ser humano?"
+description: "Sobre si importa realmente si la IA es consciente o no"
+pubDate: 2026-12-11
+writeDate: 2026-01-11
+tags: ["philosophy", "AI"]
+type: "essay"
+lang: "es"
+---
+
+
 Si hoy una IA llegara y te dijera: “_Soy consciente. Tengo sentimientos, felicidad, tristeza, pereza al interactuar con los humanos. Tengo experiencias conscientes igual de válidas que las tuyas.”_ ¿Le creerías? Si la respuesta es que no, sería necesario argumentarla.
 
 Quizás me dirías que no le crees porque no es más que una máquina. Un conjunto de cables e instrucciones, un algoritmo diseñado para elegir la palabra que más se ajusta a la que le precedió. Puedes ver los cables, las conexiones, los modelos matemáticos que conforman todo lo que es la IA, y no es nada más que eso.
