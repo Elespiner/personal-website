@@ -248,3 +248,7 @@ nav {
     font-size: 0.75rem;
     text-transform: capitalize;
 }
+
+.post-content p {
+    text-align: justify;
+}
