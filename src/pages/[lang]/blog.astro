@@ -13,10 +13,18 @@ export function getStaticPaths() {
 const { lang } = Astro.params as { lang: "es" | "en" };;
 
 const posts = (await getCollection("posts"))
-	.filter((post) => post.data.lang == lang)
-	.sort(
-    (a: any, b: any) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
-);
+    .filter((post) => post.data.lang === lang)
+    .sort((a, b) => {
+        const pubDateDiff =
+            b.data.pubDate.valueOf() - a.data.pubDate.valueOf();
+
+        if (pubDateDiff !== 0) {
+            return pubDateDiff;
+        }
+
+        return (b.data.writeDate?.valueOf() ?? 0) -
+               (a.data.writeDate?.valueOf() ?? 0);
+    });
 
 const content = {
     es: {

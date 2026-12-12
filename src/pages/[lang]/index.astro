@@ -7,9 +7,26 @@ export function getStaticPaths() {
     ];
 }
 
-const { lang } = Astro.params;
+const { lang } = Astro.params as { lang: "es" | "en" };
+
+const content = {
+    es: {
+        title: "Inicio",
+        paragraphs:
+            "Hola. Este es un espacio donde publico ideas, ensayos o cosas que me parecen interesantes."
+    },
+    en: {
+        title: "Home",
+        paragraphs:
+            "Hi. This is a space where I post ideas, essays o anything that I find interesting."
+    }
+};
+
+const page = content[lang];
+
 ---
 
 <MainLayout title="Home | Pablo Guzmán", lang={lang}>
-    <h1>{lang === "es" ? "Inicio" : "Home"}</h1>
+    <h1>{page.title}</h1>
+    <p>{page.paragraphs}</p>
 </MainLayout>

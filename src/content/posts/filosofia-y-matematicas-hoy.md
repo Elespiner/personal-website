@@ -1,7 +1,7 @@
 ---
 title: "Filosofía y Matemáticas Hoy"
 description: "Ideas sobre la necesidad de la filosofía en las matemáticas cuando irrumpe la IA"
-pubDate: 2026-11-26
+pubDate: 2026-12-11
 writeDate: 2026-11-18
 tags: ["mathematics", "philosophy", "AI"]
 type: "essay"
