@@ -252,3 +252,8 @@ nav {
 .post-content p {
     text-align: justify;
 }
+
+.post-content img {
+    display: block;
+    margin-inline: auto;
+}
