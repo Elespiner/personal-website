@@ -19,11 +19,13 @@ const languagePath = currentPath.replace(
     `/${lang}/`,
     `/${otherLang}/`
 );
+const canonicalURL = new URL(Astro.url.pathname, Astro.site);
 ---
 
 <html lang={lang}>
 	<head>
 		<meta charset="utf-8" />
+        <link rel="canonical" href={canonicalURL} />
 		<link rel="icon" type="image/svg+xml" href="/omega.svg" />
 		<link rel="icon" href="/omega.ico" />
 		<meta name="viewport" content="width=device-width" />

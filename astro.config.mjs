@@ -4,6 +4,8 @@ import { unified } from '@astrojs/markdown-remark';
 import remarkMath from 'remark-math';
 import rehypeKatex from 'rehype-katex';
 
+import sitemap from '@astrojs/sitemap';
+
 // https://astro.build/config
 export default defineConfig({
   markdown: {
@@ -16,6 +18,7 @@ export default defineConfig({
       langs: ["julia"],
       theme: "github-dark"
     }
-  }
-  
+  },
+
+  integrations: [sitemap()]
 });
