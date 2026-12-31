@@ -8,6 +8,7 @@ import sitemap from '@astrojs/sitemap';
 
 // https://astro.build/config
 export default defineConfig({
+  site: 'https://pablo.pabloguzman.workers.dev',
   markdown: {
     processor: unified({
       remarkPlugins: [remarkMath],

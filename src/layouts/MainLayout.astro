@@ -19,7 +19,8 @@ const languagePath = currentPath.replace(
     `/${lang}/`,
     `/${otherLang}/`
 );
-const canonicalURL = new URL(Astro.url.pathname, Astro.site);
+const siteBase = Astro.site ?? new URL('https://pablo.pabloguzman.workers.dev');
+const canonicalURL = new URL(Astro.url.pathname, siteBase);
 ---
 
 <html lang={lang}>
