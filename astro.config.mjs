@@ -10,6 +10,12 @@ export default defineConfig({
     processor: unified({
       remarkPlugins: [remarkMath],
       rehypePlugins: [rehypeKatex]
-    })
+    }),
+    syntaxHighlight: "shiki",
+    shikiConfig: {
+      langs: ["julia"],
+      theme: "github-dark"
+    }
   }
+  
 });

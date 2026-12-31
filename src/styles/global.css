@@ -257,3 +257,21 @@ nav {
     display: block;
     margin-inline: auto;
 }
+
+.algorithm-image-container img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.algorithm-dark {
+    display: none !important;
+}
+
+:root[data-theme="dark"] .algorithm-light {
+    display: none !important;
+}
+
+:root[data-theme="dark"] .algorithm-dark {
+    display: block !important;
+}
