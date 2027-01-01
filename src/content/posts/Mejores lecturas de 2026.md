@@ -126,7 +126,7 @@ Frankenstein me sorprendió, y eso que venía preparado para sorprenderme. Por u
 
 Pero el monstruo no nace monstruo. Si bien parece que está condicionado de nacimiento a hacer el mal (por su apariencia y sus capacidades sobrehumanas), lo que lo hace monstruo de verdad es el rechazo de los humanos y la sociedad, y en gran parte, la falta de responsabilidad del creador con su creación.
 
-El engendro de Frankenstein llama mucho la atención, sobre todo con cógmo contrasta con lo que esperamos de la cultura popular. El monstruo es en realidad muy inteligente y ágil. Habla con soltura, tiene sentimientos, y sus planes se ejecutan con cuidado.
+El engendro de Frankenstein llama mucho la atención, sobre todo con cómo contrasta con lo que esperamos de la cultura popular. El monstruo es en realidad muy inteligente y ágil. Habla con soltura, tiene sentimientos, y sus planes se ejecutan con cuidado.
 
 También, he de destacar que este es un libro muy triste y trágico, lo cual también me sorprendió. Muy recomendado para cualquiera que le guste la ciencia ficción, o que quiera conocer al monstruo de Frankenstein como no se ha logrado retratar bien en otros medios.
 
