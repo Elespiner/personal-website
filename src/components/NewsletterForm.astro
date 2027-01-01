@@ -1,0 +1,93 @@
+---
+interface Props {
+    lang: "es" | "en";
+}
+
+const { lang } = Astro.props;
+const username = "pabloguzman";
+---
+
+<section class="newsletter">
+    <h3>Newsletter</h3>
+    <p>
+        {lang === "es" ? "Recibe un correo cuando publique algo nuevo." : "Receive an email whenever a post something new."}
+        
+    </p>
+
+    <form
+        action={`https://buttondown.com/api/emails/embed-subscribe/${username}`}
+        method="post"
+    >
+        <label for="newsletter-email">{lang === "es" ? "Tu email" : "Your email"}</label>
+
+        <div class="form-row">
+            <input
+                id="newsletter-email"
+                type="email"
+                name="email"
+                placeholder="nombre@ejemplo.com"
+                required
+            />
+
+            <input type="hidden" name="embed" value="1" />
+
+            <button type="submit">{lang === "es" ? "Suscribirme" : "Subscribe"}</button>
+        </div>
+    </form>
+</section>
+
+<style>
+    .newsletter {
+        margin: 3rem 0;
+        padding: 1.5rem;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 8px;
+    }
+
+    h3 {
+        margin-top: 0;
+    }
+
+    p {
+        color: var(--text-secondary);
+    }
+
+    label {
+        display: block;
+        margin-bottom: 0.5rem;
+        font-size: 0.9rem;
+    }
+
+    .form-row {
+        display: flex;
+        gap: 0.5rem;
+    }
+
+    input[type="email"] {
+        flex: 1;
+        min-width: 0;
+        padding: 0.7rem;
+        color: var(--text);
+        background: var(--bg);
+        border: 1px solid var(--border);
+        border-radius: 4px;
+        font: inherit;
+    }
+
+    button {
+        padding: 0.7rem 1rem;
+        color: var(--bg);
+        background: var(--accent);
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+        font: inherit;
+    }
+
+    @media (max-width: 480px) {
+        .form-row {
+            flex-direction: column;
+        }
+    }
+</style>

@@ -1,6 +1,7 @@
 ---
 import type { GetStaticPaths } from "astro";
 import MainLayout from "../../layouts/MainLayout.astro";
+import NewsletterForm from "../../components/NewsletterForm.astro";
 import { getCollection } from "astro:content";
 
 export function getStaticPaths() {
@@ -71,5 +72,5 @@ const content = {
 			</article>
 		))}
 	</section>
-
+	<NewsletterForm lang={lang}/>
 </MainLayout>

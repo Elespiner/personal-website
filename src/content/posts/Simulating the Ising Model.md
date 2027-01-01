@@ -146,8 +146,9 @@ So first thing, we have to decide how are we going to represent our system, and 
 ```julia
 N = 100
 lattice_unif = ones(Int, N, N) # uniform matrix
-lattice_rand = rand((-1, 1), N, N)
+lattice_rand = rand((-1, 1), N, N) # randomly distributed matrix
 
+init_random = rand(N, N)
 lattice_n = zeros(Int, N, N)
 lattice_n[init_random .>=0.75] .= 1
 lattice_n[init_random .<0.75] .= -1
